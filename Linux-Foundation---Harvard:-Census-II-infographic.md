@@ -1,0 +1,1 @@
+![](https://linuxfoundation.org/wp-content/uploads/Harvard_Census_II_Infographic.pdf)
